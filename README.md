@@ -1,4 +1,4 @@
-# MethylSPECTRA_pipeline
+# MethylSPECTRA pipeline
 
 Processing pipeline for **MethylSPECTRA** and **SPECTRA** single-cell multi-omic data, including DNA and RNA libraries.
 
